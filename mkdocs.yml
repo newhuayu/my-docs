@@ -1,0 +1,31 @@
+site_name: ××××的学习文档
+site_description: GitHub Actions 自动部署静态文档实验站点
+site_author: ××××
+theme:
+  name: material
+  language: zh-CN
+  features:
+    - navigation.top
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+nav:
+  - 首页: index.md
+  - 关于: about.md
+  - 指南: guide.md
+  - API参考: api.md
+markdown_extensions:
+  - tables
+  - fenced_code
+  - admonition
