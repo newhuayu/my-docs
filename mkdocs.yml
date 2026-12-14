@@ -3,7 +3,6 @@ site_description: GitHub Actions 自动部署静态文档实验站点
 site_author: ××××
 theme:
   name: material
-  language: zh-CN
   features:
     - navigation.top
     - search.highlight
