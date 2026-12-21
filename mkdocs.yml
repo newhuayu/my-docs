@@ -1,6 +1,6 @@
-site_name: ××××的学习文档
+site_name: 刘宏義的学习文档
 site_description: GitHub Actions 自动部署静态文档实验站点
-site_author: ××××
+site_author: 刘宏義
 theme:
   name: material
   features:
